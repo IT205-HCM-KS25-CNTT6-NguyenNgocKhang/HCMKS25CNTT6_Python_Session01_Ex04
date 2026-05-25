@@ -9,10 +9,10 @@ Input/Output
         - xác nhận kiểu dữ liệu chuẩn hóa
 
 Giải pháp
-cách 1: ép kiểu ngay khi nhập
-cách 2: ép kiểu sau khi nhập 
+cách 1: ép kiểu trực tiếp khi nhập
+cách 2: nhập chuỗi rồi ép kiểu sau 
 
--> lựa chọn tốt nhất: cách 1 - ép kiểu ngay khi nhập
+-> lựa chọn tốt nhất: cách 1 - ép kiểu trực tiếp khi nhập
 Lý do: tốc độ nhập liệu nhanh, giảm thiểu sai sót, không cần thêm biến trung gian.
 
 '''
